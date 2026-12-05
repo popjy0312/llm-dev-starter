@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+/secrets/
+/.worktrees/
+.claude/worktrees/
+.claude/settings.local.json
+CLAUDE.local.md
+AGENTS.override.md
